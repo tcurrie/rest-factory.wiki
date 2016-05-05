@@ -1,6 +1,7 @@
 The motivation of this library is to reduce the amount of boilerplate code needed to create a rest service and matching client without resorting to a code generator.  Ideally you would publish an api composed of interfaces and the supporting model objects.  On the service side you would provide an implementation of the interface and annotate it as a RestService.  On the client side you would import the interface that you need and create a client instance using a static factory method, providing it a base url supplier.
    
 On the service side:
+
     <!-- Generated Rest servlet -->
     <servlet>
         <servlet-name>generated-rest</servlet-name>
