@@ -2,6 +2,15 @@ The motivation of this library is to reduce the amount of boilerplate code neede
    
 On the service side:
 
+        @RestService
+        public class TestService implements TestApi {
+
+On the client side:
+
+        final TestApi client = RestClientFactory.create(TestApi.class, ()->url);
+
+The rest service is generated during start up through AOP from a servlet, but if you are using an older setup that does not initialize the servlet automatically, you can force this to happen by loading it in your web.xml:
+
     <!-- Generated Rest servlet -->
     <servlet>
         <servlet-name>generated-rest</servlet-name>
@@ -12,10 +21,4 @@ On the service side:
         <servlet-name>generated-rest</servlet-name>
         <url-pattern>/generated-rest/*</url-pattern>
     </servlet-mapping>
-
-        @RestService
-        public class TestService implements TestApi {
-
-On the client side:
-
-        final TestApi client = RestClientFactory.create(TestApi.class, ()->url);
+ 
