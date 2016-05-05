@@ -6,6 +6,7 @@ On the service side:
 
 1. Add the servlet:
 
+
     <!-- Generated Rest servlet -->
     <servlet>
         <servlet-name>generated-rest</servlet-name>
