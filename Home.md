@@ -4,6 +4,7 @@
 
 On the service side:
 1) Add the servlet:
+
     <!-- Generated Rest servlet -->
     <servlet>
         <servlet-name>generated-rest</servlet-name>
@@ -16,9 +17,11 @@ On the service side:
     </servlet-mapping>
 
 2) Annotate any classes you want to expose:
+
         @RestService
         public class TestService implements TestApi {
 
 On the client side:
 1) Create a client instance:
+
         final TestApi client = simple.rest.factory.client.RestClientFactory.create(TestApi.class, ()->url);
