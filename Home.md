@@ -1,12 +1,6 @@
-# rest-factory
-
-**Simple rest client-server factory, you give it a url, it does the rest!**
-
+The motivation of this library is to reduce the amount of boilerplate code needed to create a rest service and matching client without resorting to a code generator.  Ideally you would publish an api composed of interfaces and the supporting model objects.  On the service side you would provide an implementation of the interface and annotate it as a RestService.  On the client side you would import the interface that you need and create a client instance using a static factory method, providing it a base url supplier.
+   
 On the service side:
-
-1. Add the servlet:
-
-
     <!-- Generated Rest servlet -->
     <servlet>
         <servlet-name>generated-rest</servlet-name>
@@ -17,8 +11,6 @@ On the service side:
         <servlet-name>generated-rest</servlet-name>
         <url-pattern>/generated-rest/*</url-pattern>
     </servlet-mapping>
-
-2. Annotate any classes you want to expose:
 
         @RestService
         public class TestService implements TestApi {
