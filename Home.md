@@ -3,7 +3,7 @@
 **Simple rest client-server factory, you give it a url, it does the rest!**
 
 On the service side:
-1) Add the servlet:
+1. Add the servlet:
 
     <!-- Generated Rest servlet -->
     <servlet>
@@ -16,12 +16,12 @@ On the service side:
         <url-pattern>/generated-rest/*</url-pattern>
     </servlet-mapping>
 
-2) Annotate any classes you want to expose:
+2. Annotate any classes you want to expose:
 
         @RestService
         public class TestService implements TestApi {
 
 On the client side:
-1) Create a client instance:
+1. Create a client instance:
 
         final TestApi client = simple.rest.factory.client.RestClientFactory.create(TestApi.class, ()->url);
