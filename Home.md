@@ -3,6 +3,7 @@
 **Simple rest client-server factory, you give it a url, it does the rest!**
 
 On the service side:
+
 1. Add the servlet:
 
     <!-- Generated Rest servlet -->
@@ -22,6 +23,7 @@ On the service side:
         public class TestService implements TestApi {
 
 On the client side:
+
 1. Create a client instance:
 
         final TestApi client = simple.rest.factory.client.RestClientFactory.create(TestApi.class, ()->url);
