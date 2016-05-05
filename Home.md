@@ -18,6 +18,4 @@ On the service side:
 
 On the client side:
 
-1. Create a client instance:
-
         final TestApi client = simple.rest.factory.client.RestClientFactory.create(TestApi.class, ()->url);
