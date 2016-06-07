@@ -8,7 +8,7 @@ On the service side:
 
 On the client side:
 ```java
-        final TestApi client = RestClientFactory.create(TestApi.class, ()->url);
+        final TestApi client = RestClientFactory.create(TestApi.class, ()->url, ()->timeOut);
 ```
 The rest service is generated during start up through AOP from a servlet, but if you are using an older setup that does not initialize the servlet automatically, you can force this to happen by loading it in your web.xml:
 ```xml
